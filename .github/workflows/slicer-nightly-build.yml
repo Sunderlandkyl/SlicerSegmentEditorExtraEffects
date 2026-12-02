@@ -12,11 +12,11 @@ jobs:
   build:
     permissions:
       contents: write
-    # On Slicer/Slicer: Slicer/Slicer/.github/workflows/extension-build.yml@main,
+    # On Slicer/SlicerCI: Slicer/SlicerCI/.github/workflows/extension-build.yml@main,
     # without slicer-repository and slicer-ref.
-    uses: Sunderlandkyl/Slicer/.github/workflows/extension-build.yml@ci/github-actions-build
+    uses: Sunderlandkyl/SlicerCI/.github/workflows/extension-build.yml@main
     with:
       publish: true
       extension-name: SegmentEditorExtraEffects
-      slicer-repository: Sunderlandkyl/Slicer
-      slicer-ref: ci/github-actions-build
+      slicer-repository: Sunderlandkyl/SlicerCI
+      slicer-ref: main
